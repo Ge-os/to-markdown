@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.eggs/
+*.egg-info/
+
+.ocr_progress.json
+prepared_images/
+markdown/
+files/
